@@ -1,0 +1,8 @@
+/home/iacob/Codes/pong-sdl/build/CMakeFiles/program.dir
+/home/iacob/Codes/pong-sdl/build/CMakeFiles/edit_cache.dir
+/home/iacob/Codes/pong-sdl/build/CMakeFiles/rebuild_cache.dir
+/home/iacob/Codes/pong-sdl/build/vendored/SDL/CMakeFiles/SDL3-shared.dir
+/home/iacob/Codes/pong-sdl/build/vendored/SDL/CMakeFiles/SDL3_test.dir
+/home/iacob/Codes/pong-sdl/build/vendored/SDL/CMakeFiles/SDL_uclibc.dir
+/home/iacob/Codes/pong-sdl/build/vendored/SDL/CMakeFiles/edit_cache.dir
+/home/iacob/Codes/pong-sdl/build/vendored/SDL/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,19 @@
+vendored/SDL/CMakeFiles/SDL3-shared.dir/src/gpu/xr/SDL_openxrdyn.c.o: \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/gpu/xr/SDL_openxrdyn.c \
+ /usr/include/stdc-predef.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/SDL_internal.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/gpu/xr/SDL_openxrdyn.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/gpu/xr/SDL_openxr_internal.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/gpu/xr/../../video/khronos/openxr/openxr.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/gpu/xr/../../video/khronos/openxr/openxr_platform_defines.h \
+ /usr/lib/gcc/x86_64-linux-gnu/14/include/stddef.h \
+ /usr/lib/gcc/x86_64-linux-gnu/14/include/stdint.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/gpu/xr/../../video/khronos/openxr/openxr_platform.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/gpu/xr/../../video/khronos/openxr/openxr.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/gpu/xr/SDL_openxrsym.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_dlopennote.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_openxr.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_stdinc.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_gpu.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_begin_code.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_close_code.h

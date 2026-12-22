@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/program.dir/link.d CMakeFiles/program.dir/source/main.cc.o -o program  -Wl,-rpath,/home/iacob/Codes/pong-sdl/build libSDL3.so.0.5.2

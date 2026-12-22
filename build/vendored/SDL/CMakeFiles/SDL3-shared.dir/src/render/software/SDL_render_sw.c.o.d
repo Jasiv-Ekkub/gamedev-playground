@@ -1,0 +1,28 @@
+vendored/SDL/CMakeFiles/SDL3-shared.dir/src/render/software/SDL_render_sw.c.o: \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/SDL_render_sw.c \
+ /usr/include/stdc-predef.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/SDL_internal.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/../SDL_sysrender.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/../../video/SDL_surface_c.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/../../video/SDL_blit.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/../SDL_yuv_sw_c.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/SDL_render_sw_c.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/SDL_draw.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/../../video/SDL_surface_c.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/SDL_blendfillrect.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/SDL_blendline.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/SDL_blendpoint.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/SDL_drawline.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/SDL_drawpoint.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/SDL_triangle.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/../../video/SDL_pixels_c.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/../../video/SDL_rotate.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/../../video/SDL_sysvideo.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_vulkan.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_stdinc.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_error.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_video.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_begin_code.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_close_code.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/include/SDL3/SDL_wgpu.h \
+ /home/iacob/Codes/pong-sdl/vendored/SDL/src/render/software/../../video/SDL_surface_c.h
