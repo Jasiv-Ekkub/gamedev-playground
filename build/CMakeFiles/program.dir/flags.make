@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = -I/home/iacob/Codes/pong-sdl/source -I/home/iacob/Codes/pong-sdl/build/vendored/SDL/include-revision -I/home/iacob/Codes/pong-sdl/vendored/SDL/include
 
-CXX_FLAGS = 
+CXX_FLAGS = -O3 -std=c++23
 

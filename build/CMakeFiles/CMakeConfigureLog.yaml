@@ -7919,3 +7919,43 @@ events:
         
       exitCode: 0
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/FindX11.cmake:750 (check_library_exists)"
+      - "vendored/SDL/cmake/sdlchecks.cmake:290 (find_package)"
+      - "vendored/SDL/CMakeLists.txt:2086 (CheckX11)"
+    checks:
+      - "Looking for IceConnectionNumber in ICE"
+    directories:
+      source: "/home/iacob/Codes/pong-sdl/build/CMakeFiles/CMakeScratch/TryCompile-tpGgcA"
+      binary: "/home/iacob/Codes/pong-sdl/build/CMakeFiles/CMakeScratch/TryCompile-tpGgcA"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/iacob/Codes/pong-sdl/vendored/SDL/cmake"
+    buildResult:
+      variable: "CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER"
+      cached: true
+      stdout: |
+        Change Dir: '/home/iacob/Codes/pong-sdl/build/CMakeFiles/CMakeScratch/TryCompile-tpGgcA'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_28c25/fast
+        gmake[1]: Entering directory '/home/iacob/Codes/pong-sdl/build/CMakeFiles/CMakeScratch/TryCompile-tpGgcA'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_28c25.dir/build.make CMakeFiles/cmTC_28c25.dir/build
+        gmake[2]: Entering directory '/home/iacob/Codes/pong-sdl/build/CMakeFiles/CMakeScratch/TryCompile-tpGgcA'
+        Building C object CMakeFiles/cmTC_28c25.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber  -D_GNU_SOURCE=1 -o CMakeFiles/cmTC_28c25.dir/CheckFunctionExists.c.o -c /home/iacob/Codes/pong-sdl/build/CMakeFiles/CMakeScratch/TryCompile-tpGgcA/CheckFunctionExists.c
+        Linking C executable cmTC_28c25
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_28c25.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber  -D_GNU_SOURCE=1 CMakeFiles/cmTC_28c25.dir/CheckFunctionExists.c.o -o cmTC_28c25  -lICE
+        gmake[2]: Leaving directory '/home/iacob/Codes/pong-sdl/build/CMakeFiles/CMakeScratch/TryCompile-tpGgcA'
+        gmake[1]: Leaving directory '/home/iacob/Codes/pong-sdl/build/CMakeFiles/CMakeScratch/TryCompile-tpGgcA'
+        
+      exitCode: 0
+...
