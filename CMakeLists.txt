@@ -16,6 +16,8 @@ add_executable(program)
 target_sources(program
     PRIVATE
         source/main.cc
+        source/random.cc
+        source/ball.cc
 )
 
 target_include_directories(program

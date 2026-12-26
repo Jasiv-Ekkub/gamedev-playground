@@ -3,32 +3,35 @@
 
 #include <SDL3/SDL.h>
 
-#include "ecs.hh"
+#include "ball.hh"
+#include "random.hh"
 
 class Game
 {
-    ECS<1024, int, double> ecs{};
+
+    Ball m_ball;
+    float time = 0;
 
     public:
 
-    Game()
+    Game() : m_ball{{50, 50}, 30}
     {
-        ecs.SetProperty<0>(0, 2137);
-        ecs.SetProperty<1>(0, 4.20);
-        
     }
 
     void update(const float delta_time, const bool *keyboard_state)
     {
-        if(keyboard_state[SDL_SCANCODE_SPACE])
+        time += delta_time;
+        if(time > 1)
         {
-            SDL_Log("test: %i", ecs.GetProperty<0>(0));
-            SDL_Log("test: %f", ecs.GetProperty<1>(0));
+            time -= 1;
+            m_ball.setVelocity(getRandomFPoint(100));
         }
+        m_ball.update(delta_time);
     }
 
     void draw(SDL_Renderer *renderer)
     {
+        m_ball.draw(renderer);
     }
 };
 

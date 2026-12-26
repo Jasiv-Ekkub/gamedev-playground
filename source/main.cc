@@ -36,6 +36,7 @@ SDL_AppResult SDL_AppInit(void **appstate, int argc, char *argv[])
     }
     SDL_SetRenderLogicalPresentation(context.renderer, screen_width, screen_height, SDL_LOGICAL_PRESENTATION_LETTERBOX);
 
+    SDL_srand(1234);
     return SDL_APP_CONTINUE;
 }
 
